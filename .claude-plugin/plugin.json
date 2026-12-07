@@ -1,0 +1,17 @@
+{
+  "name": "decision-stack",
+  "version": "0.1.0",
+  "description": "Set up and maintain a decision stack that people and their agents use to make calls on their own.",
+  "author": {
+    "name": "Zentrik AI"
+  },
+  "keywords": [
+    "product",
+    "strategy",
+    "decision stack",
+    "agents",
+    "context"
+  ],
+  "repository": "https://github.com/Zentrik-AI/decision-stack-harness",
+  "license": "Apache-2.0"
+}
