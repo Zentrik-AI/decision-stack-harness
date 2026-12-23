@@ -1,0 +1,13 @@
+name: Decision stack check
+description: Checks that the decision stack card is short, complete and reachable, and says when a review is due.
+inputs:
+  path:
+    description: The repository to check
+    default: .
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        TARGET: ${{ inputs.path }}
+      run: node "$GITHUB_ACTION_PATH/skills/decision-stack-setup/scripts/decision-stack.mjs" check "$TARGET"

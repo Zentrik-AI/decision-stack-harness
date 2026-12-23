@@ -1,0 +1,14 @@
+{
+  "name": "decision-stack-harness",
+  "owner": { "name": "Zentrik", "url": "https://zentrik.ai" },
+  "metadata": { "description": "Put your team's decision stack where the work happens." },
+  "plugins": [
+    {
+      "name": "decision-stack-harness",
+      "source": "./",
+      "description": "Set up, use and review a decision stack that people and agents share.",
+      "category": "productivity",
+      "license": "Apache-2.0"
+    }
+  ]
+}

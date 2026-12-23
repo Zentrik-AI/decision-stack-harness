@@ -1,0 +1,8 @@
+{
+  "name": "decision-stack-harness",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "bin": { "decision-stack": "skills/decision-stack-setup/scripts/decision-stack.mjs" },
+  "scripts": { "test": "node --test test/decision-stack.test.mjs" }
+}
