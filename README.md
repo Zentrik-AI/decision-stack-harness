@@ -1,85 +1,165 @@
-# Decision stack for teams and their agents
+# Decision Stack Harness
 
-> Working draft. The name and the references to Martin Eriksson's work are
-> waiting on his OK.
+Ask five agents the same product question and they will probably agree with each
+other. In our tests they often didn't agree with the person in charge: they
+shipped the feature before fixing the bug, added a setting instead of picking a
+default, and edited a live page the founder wanted to be asked about.
 
-Your agents make product calls all day. Most of them have never read your
-strategy. This gives them one page of it, in your words, and a way to tell you
-where it ran out.
+This puts your team's [Decision Stack](https://www.thedecisionstack.com) where
+the work happens: a card of under 200 words that every agent session starts
+with, written from decisions you have already made. When a line settles a call,
+the agent makes it and names the line. When no line does, it leaves you a note,
+and the calls that keep coming back become your next line.
 
-It is built on the [Decision Stack](https://www.thedecisionstack.com) by
-Martin Eriksson: vision, strategy, objectives, opportunities and principles,
-each one the *how* of the layer above and the *why* of the layer below. Read
-the book for the thinking. This repository is the part that makes it run.
-
-## What you get
-
-**One block and one folder.** Setup adds one marked block to your agent
-instructions file: the card, 200 words at most, in your words. It adds a
-`decision-stack/` folder beside it. Nothing else in your repository changes,
-and nothing you already wrote is copied: where a layer is already good, the
-stack points to it.
-
-```
-AGENTS.md              + the card (the only copy)
-decision-stack/
-  vision.md            where are we going?
-  strategy.md          how will we get there? (each choice names its "not")
-  objectives.md        what matters right now?
-  opportunities.md     what are we acting on?
-  principles.md        which way do we lean? ("X, even over Y", and what it costs)
-  ledger/              one small note per call the stack did not settle
-```
-
-**Three skills.**
-
-| Skill | Who runs it | What it does |
-| --- | --- | --- |
-| `decision-stack-setup` | You, once | Reads what your repository already says, shows you the principles it found, interviews you for the gaps, writes the stack |
-| `decision-stack-flag` | Your agents, as they work | Leaves a note when the stack did not settle a call, and keeps working |
-| `decision-stack-review` | You, every few weeks | Turns the ledger into proposed changes to the stack |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/how-it-works-dark.svg">
+  <img src="docs/images/how-it-works-light.svg" alt="A call meets the card. If a line settles it, the agent makes the call and names the line. If it needs a person, the agent asks. If no line covers it and the call is easy to undo, the agent decides and leaves a note, and you review the notes." width="920">
+</picture>
 
 ## Start
 
-Install the plugin, open your product repository (or an empty folder), and
-say: *set up our decision stack*. Plan on ten to twenty minutes. If your
-strategy lives in documents or slides, have them ready to paste.
+**You lead product and don't code.** Sit down with one engineer for half an
+hour. Bring your strategy in whatever shape it is in, slides included, and the
+last three times you had to pick between two good things. You leave with a card
+like the one below.
 
-## How agents use it
+**You use a coding agent.** In Claude Code:
 
-- They always carry the card.
-- They open a layer only when the card is not enough for the call in front
-  of them.
-- When the stack does not settle a call, they decide, keep going, and leave
-  a note in the ledger. They stop only for the calls you listed under "stop
-  and ask".
+```
+/plugin install decision-stack-harness --marketplace Zentrik-AI/decision-stack-harness
+```
 
-## What we learned from testing it
+In Codex, Cursor or Copilot:
 
-We ran setup against three made-up teams with simulated leaders, then had
-three readers judge the results cold (see `sim/`). What changed because of
-that:
+```bash
+npx skills add Zentrik-AI/decision-stack-harness
+```
 
-- The card lives in one place. Two copies drift.
-- Setup installs only what your instructions file does not already say, and
-  never softens a rule you already have.
-- A principle that only restates a strategy choice is dropped. Each one kept
-  says what it costs.
-- Setup ends by showing one call an agent now makes differently.
+Open your product repository, or an empty folder, and say *set up our decision
+stack*. You get a draft in the first reply or two, not a questionnaire. Correct
+what is wrong and stop whenever you need to. Only what you confirmed goes in,
+and one existing file changes.
 
-## Fill it with what your customers say
+**Your team works in a chat assistant.** Paste the finished card into the
+project instructions in Claude, ChatGPT or Gemini.
 
-The stack tells agents how you decide. It does not tell them what your
-customers need. [Zentrik](https://zentrik.ai) fills the opportunities layer
-from your calls, tickets and feedback, and sponsors this repository.
+## What it looks like
 
-## In this repository
+Lantern Row is a made-up company that sells tickets for small music venues. The
+assistant read its repository, and opened with this:
 
-- `template/decision-stack/`: the empty stack.
-- `skills/`: the three skills.
-- `sim/`: synthetic teams and simulated leaders we use to test the setup
-  skill before a person sees it.
+> The goal is fuller rooms, but three times this autumn the easy money lost to
+> keeping fans' trust: no dynamic pricing, no fee on resale (90k a year, by
+> Mina's count), and refunds before the promoter agrees. Nobody has written that
+> down as a rule.
 
-## License
+The founder answered three messages. This is the whole card:
 
-Apache 2.0. The Decision Stack model and book are Martin Eriksson's.
+> **Where we're going.** The 1,400 independent rooms in the UK and Ireland sell
+> out, and we only win when they do.
+>
+> **We choose**
+> - Rooms of 80 to 900, not stadiums, arenas or festivals.
+> - The venue's own page, not a fan app this year.
+> - Resale at face value with no fee, not income from resale.
+>
+> **What matters now (to March 2027).** Average sell-through on a normal Tuesday
+> from 41% to 55% · 300 venues live, from 212.
+>
+> **When two good options compete**
+> 1. A fan gets their money back today, even over what is easier for the promoter.
+> 2. What works in a dark basement with no signal, even over a nicer or fuller design.
+> 3. One good default, shipped, even over offering a choice.
+> 4. A fuller Tuesday at a venue we have, even over signing a new one.
+>
+> **Agents never:** move money, message fans or promoters, or change a ticket
+> price themselves. What they build can.
+>
+> **Ask Theo before:** touching a live on-sale.
+
+[Read the whole conversation](examples/lantern-row/conversation.md), or see
+[what it left in the repository](examples/lantern-row/repository).
+
+## Does it work?
+
+We gave agents 20 product calls at four made-up companies, with agents playing
+the leaders. Five fresh agents answered each call, with and without the card.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/results-dark.svg">
+  <img src="docs/images/results-light.svg" alt="Dot chart. Without the card, 45 of 100 answers match the leader. With the card, 79 of 100 do. Each column of five dots is one call, and the five agents almost always agree with each other." width="920">
+</picture>
+
+Five agents nearly always answered alike, so it is fairer to count calls: the
+majority matched the leader on 9 of 20 without the card and on 16 with it. On
+the calls the leader wanted a person to make, 4 of 20 answers chose to ask. With
+the card, all 20 did.
+
+The card also lost four calls, mostly because the leader had never mentioned the
+subject, and a vaguely worded line failed even when agents had read it.
+[What we tried, what went wrong and what this does not prove](sim/README.md).
+
+## A month later
+
+The card gets better by being used. In our longest run, agents met the same
+open question in a receipt email, an audience list and a weekly report, and
+gathered all three in one note. The person running the review read it and wrote
+a new line:
+
+> What a venue knows about its fans belongs to that venue. We never use it to
+> sell another venue's show, even when it would sell tickets.
+
+[Read the review](examples/lantern-row/a-month-later/review.md), or
+[the six tasks that led to it](examples/lantern-row/a-month-later/tasks.md).
+
+## What you can ask for
+
+| Say | You get |
+| --- | --- |
+| *set up our decision stack* | A draft from what you have already decided, then the card, installed |
+| *take this to the stack* | The line that settles a request, what it costs, and what would change the answer |
+| *review our decision stack* | The calls that kept coming back, and one proposed line for each |
+
+Setup leaves one block in your instructions file and one folder:
+
+```
+AGENTS.md or CLAUDE.md     the card
+decision-stack/
+  vision.md                Where are we going?
+  strategy.md              How will we get there?
+  objectives.md            What is important right now?
+  opportunities.md         What actions are we taking?
+  principles.md            How do we choose between actions?
+  ledger/                  the calls the stack did not settle
+```
+
+A layer that already lives somewhere good stays there. The file just says where.
+
+[Running it day to day](docs/day-to-day.md) covers reviews, the CI check,
+several repositories and several teams.
+
+## Where this comes from
+
+The Decision Stack is [Martin Eriksson's](https://martineriksson.com). It is a
+mental model that connects vision, strategy, objectives, opportunities and
+principles: ask "how?" on the way down and "why?" on the way up. Read
+[his book](https://www.thedecisionstack.com/book/) for how to make the choices.
+He has not reviewed or endorsed this repository.
+
+Nothing here makes a choice for you. The files hold what you decided and say so
+when you haven't.
+
+Two other tools work with the same ideas. [Lunastak](https://lunastak.io), by
+Jonny Schneider, helps you think a stack through and draft it in an app.
+[Dotwork](https://www.dotwork.com) records decisions with the reasons behind
+them and serves them to agents. This one is plain files in your repository, and
+setup can start from a stack you made anywhere else.
+
+[Zentrik](https://zentrik.ai) maintains this repository.
+
+## Contributing
+
+Tell us about a call your card got wrong; that is the most useful thing you can
+send. [CONTRIBUTING.md](CONTRIBUTING.md) has the rest.
+
+Apache 2.0. The Decision Stack, its name and its book belong to Martin Eriksson.
