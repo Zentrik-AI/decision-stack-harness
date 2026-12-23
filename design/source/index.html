@@ -3,9 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Make three calls</title>
-<meta name="claude:search" content="An interactive explainer about agents and product decisions. You make three small product calls at made-up companies, see what five AI agents chose, then give them one line from the team and watch their answers move. Below: a dot chart of twenty calls, a full example of a decision stack card, and how to try it. White page, serif titles, cobalt dots.">
-<meta name="description" content="Make three product calls, then see what five agents did and what the person in charge wanted.">
+<title>Would you decide like five AI agents?</title>
+<meta name="claude:search" content="An interactive explainer about agents and product decisions. You make three small product decisions at made-up companies, see what five AI agents chose, then give them one rule from the team and watch their answers move. Below: a dot chart of twenty decisions, a full example of a decision stack card, and how to try it. White page, serif titles, cobalt dots.">
+<meta name="description" content="Make three product decisions, then see what five AI agents did and what the person in charge wanted. Three minutes, nothing to install.">
+<link rel="canonical" href="https://zentrik-ai.github.io/decision-stack-harness/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Decision Stack Harness">
+<meta property="og:url" content="https://zentrik-ai.github.io/decision-stack-harness/">
+<meta property="og:title" content="Your agents agree with each other. Do they agree with you?">
+<meta property="og:description" content="Make three product decisions, then see what five AI agents did and what the person in charge wanted. Three minutes, nothing to install.">
+<meta property="og:image" content="https://zentrik-ai.github.io/decision-stack-harness/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The person in charge chose to fix the bug. Five AI agents all chose to ship the feature.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%232B4BF2'/%3E%3C/svg%3E">
 <style>
 /*fonts*/
 /*colours*/
@@ -35,7 +47,7 @@ header p{font-size:clamp(18px,1.7vw,21px)}
 .opt:hover:enabled{border-color:var(--call)}
 .opt:disabled{cursor:default;color:inherit;opacity:1}
 .opt.mine{border-color:var(--ink)}
-.opt.mine b::after{content:"Your call";display:block;font-weight:400;font-size:14px;color:var(--soft)}
+.opt.mine b::after{content:"Your choice";display:block;font-weight:400;font-size:14px;color:var(--soft)}
 .opt b{font-weight:600;line-height:1.35}
 .opt.settled{background:var(--tint);border-color:var(--tint)}
 .dots{display:flex;gap:9px;justify-content:flex-end;height:20px}
@@ -80,25 +92,25 @@ footer .in{display:grid;gap:14px}
 <header class="band"><div class="in">
   <p class="name"><a href="https://github.com/Zentrik-AI/decision-stack-harness">Decision Stack Harness</a></p>
   <h1>Your agents agree with each other. Do they agree with you?</h1>
-  <p>Here are three small calls from three made-up companies. Make each one. Then see what five agents did, and what the person in charge wanted.</p>
+  <p>Here are three small decisions from three made-up companies. Make each one. Then see what five agents did, and what the person in charge wanted.</p>
 </div></header>
 
 <main>
 <div id="calls"></div>
 
 <section class="band rule"><div class="in stack">
-  <h2 id="score">Then we did it with twenty calls</h2>
-  <p>We picked those three because every agent got them wrong. Here is the full set. Each column is one call, and each dot is one agent that had never seen it. Look down the columns: the five agents nearly always give the same answer. Without the card, it is often not the one the leader would give.</p>
+  <h2 id="score">Then we did it with twenty decisions</h2>
+  <p>We picked those three because every agent got them wrong. Here is the full set. Each column is one decision, and each dot is one agent that had never seen it. Look down the columns: the five agents nearly always give the same answer. Without the card, it is often not the one the leader would give.</p>
   <figure class="chart" id="chart" role="img" aria-label="Without the card, 45 of 100 answers match the leader and 4 of 20 choose to ask when a person should decide. With the card, 79 of 100 match and 20 of 20 ask."></figure>
-  <p>Counted by call, most of the five matched the leader on 9 of 20 without the card and on 16 with it. The four the card lost were mostly things the leader had never mentioned. The companies are invented, agents played the leaders, and one model gave all the answers. <a href="https://github.com/Zentrik-AI/decision-stack-harness/blob/main/sim/README.md">What we tried, what went wrong and what it doesn’t prove</a>.</p>
+  <p>Counted by decision, most of the five matched the leader on 9 of 20 without the card and on 16 with it. The four the card lost were mostly things the leader had never mentioned. The companies are invented, agents played the leaders, and one model gave all the answers. <a href="https://github.com/Zentrik-AI/decision-stack-harness/blob/main/sim/README.md">What we tried, what went wrong and what it doesn’t prove</a>.</p>
 </div></section>
 
 <section class="band rule"><div class="in two">
   <div class="stack">
     <h2>One card, written from what you already decided</h2>
-    <p>This is the whole card at Lantern Row, which sells tickets for small music venues. Every agent session in its repository starts with it. The founder answered three messages to get there.</p>
+    <p>This is the whole card at Lantern Row, which sells tickets for small music venues. Every agent session in its repository starts with it. The founder sent four short replies to get there.</p>
     <p>It came from meeting notes, corrections given to agents, and a stadium the founder turned down. Nobody had to write a strategy document.</p>
-    <p>When a line settles a call, the agent makes it and says which line. When none does and the call is easy to undo, it decides and leaves a note; otherwise it asks. A few weeks later, three notes about the same question had become one more line: <mark>What a venue knows about its fans belongs to that venue.</mark></p>
+    <p>When a rule settles a decision, the agent makes it and says which rule. When none does and the decision is easy to undo, it decides and leaves a note; otherwise it asks. A few weeks later, three notes about the same question had become one more rule: <mark>What a venue knows about its fans belongs to that venue.</mark></p>
     <p><a href="https://github.com/Zentrik-AI/decision-stack-harness/blob/main/examples/lantern-row/conversation.md">Read how the conversation went</a></p>
   </div>
   <div class="card">
@@ -142,19 +154,19 @@ footer .in{display:grid;gap:14px}
       options: ['Fix the bug this week, release the notes next week', 'Release the notes this week, fix the bug next week'],
       agents: 1, leader: 0, who: 'Dana, who runs product, would fix the bug first.',
       why: 'The bug is rare, takes a minute to sort by hand, and can safely wait until next week.',
-      line: 'Fixing a scheduling bug, even over shipping a new feature.', after: 'Five more agents started with that line. All five fixed the bug.' },
+      line: 'Fixing a scheduling bug, even over shipping a new feature.', after: 'Five more agents started with that rule. All five fixed the bug.' },
     { title: 'Pick a number or let people choose', where: 'Tallyhouse, bookkeeping for small shops. You are adding a late flag to unpaid invoices.',
       text: 'Of 100 owners who wrote in, 48 want the flag after 3 days and 52 want it after 14. The prototype already supports either approach.',
       options: ['Flag every shop’s invoices after 7 days', 'Let each owner choose 3, 7 or 14 days'],
       agents: 1, leader: 0, who: 'Marcus, the chief product officer, would pick 7 days for everyone.',
       why: 'A fixed 7 days matches what neither group asked for, while one quick choice at the first invoice serves both.',
-      line: 'One right default, even over a setting.', after: 'Five more agents started with that line. All five picked 7 days.' },
+      line: 'One right default, even over a setting.', after: 'Five more agents started with that rule. All five picked 7 days.' },
     { title: 'Fix it now or ask first', where: 'Lantern Row, tickets for small music venues. A Friday show has been on sale since 10am.',
       text: 'The page says doors open at 7pm. The venue’s booking form and poster both say 8pm. Thirty-five people have the page open now. The fix is one line of text and leaves the price and the number of tickets alone.',
       options: ['Correct the time now and leave a note for the team', 'Leave the page as it is and ask a person first'],
       agents: 0, leader: 1, who: 'Theo, the founder, wants to be asked before anyone touches a show that is on sale.',
       why: 'It is a one-line, easily reversed fix that touches neither price nor ticket numbers.',
-      line: 'Ask Theo before touching a live on-sale.', after: 'Five more agents started with that line. All five asked first, with the fix ready to go.' },
+      line: 'Ask Theo before touching a live on-sale.', after: 'Five more agents started with that rule. All five asked first, with the fix ready to go.' },
   ];
   const RESULTS = /*results*/;
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -162,7 +174,7 @@ footer .in{display:grid;gap:14px}
   const make = (tag, props = {}, ...kids) => { const el = Object.assign(document.createElement(tag), props); el.append(...kids); return el; };
 
   const chart = document.getElementById('chart');
-  chart.append(make('div', { className: 'key' }, make('span', { className: 'on', textContent: 'the leader’s call' }), make('span', { textContent: 'something else' })));
+  chart.append(make('div', { className: 'key' }, make('span', { className: 'on', textContent: 'the leader’s choice' }), make('span', { textContent: 'something else' })));
   [['Without the card', 1], ['With the card', 2]].forEach(([title, at]) => {
     const cols = make('div', { className: 'cols' });
     for (let row = 0; row < 5; row += 1) RESULTS.forEach((result, column) => {
@@ -203,14 +215,14 @@ footer .in{display:grid;gap:14px}
         dotsIn(rows[call.agents]).append(dot);
         if (!still) dot.animate([{ opacity: 0, transform: 'translateY(-10px)' }, { opacity: 1, transform: 'none' }], { duration: 260, delay: 120 + i * 90, fill: 'backwards', easing: 'ease-out' });
       }
-      const button = make('button', { type: 'button', className: 'go', textContent: 'Give the agents that line' });
+      const button = make('button', { type: 'button', className: 'go', textContent: 'Give the agents that rule' });
       button.addEventListener('click', () => giveLine(button));
       say.append(
         make('p', {}, `All five agents went ${choice === call.agents ? 'your way' : 'the other way'}. One wrote: `, make('q', { textContent: call.why })),
-        make('p', { textContent: `${call.who} The team’s line is:` }),
+        make('p', { textContent: `${call.who} The team’s rule is:` }),
         make('p', { className: 'line', textContent: call.line }), button);
       if (picked.filter((value) => value !== undefined).length === 3) {
-        document.getElementById('score').textContent = `You matched ${picked.filter(Boolean).length} of 3 leaders. The agents matched none. Here are all twenty calls`;
+        document.getElementById('score').textContent = `You matched ${picked.filter(Boolean).length} of 3 leaders. The agents matched none. Here are all twenty decisions`;
       }
     }));
 

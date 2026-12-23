@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" role="img" aria-labelledby="t d">
-<title id="t">How a call moves through the stack</title>
-<desc id="d">A call meets the card. If a line settles it, the agent makes the call and names the line. If it needs a person, the agent stops and asks. If no line covers it, the agent decides when the call is easy to undo and leaves a note, and asks when it is not. You review the notes, and calls that keep coming back become one new line on the card.</desc>
+<title id="t">How a decision moves through the stack</title>
+<desc id="d">A decision meets the card. If a rule settles it, the agent decides and names the rule. If it needs a person, the agent stops and asks. If no rule covers it, the agent decides when it is easy to undo and leaves a note, and asks when it is not. You review the notes, and questions that keep coming back become one new rule on the card.</desc>
 <!-- fonts -->
 <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 8 5 1 9" fill="none" stroke="{soft}" stroke-width="1.6"/></marker>
 <marker id="c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 8 5 1 9" fill="none" stroke="{call}" stroke-width="1.6"/></marker></defs>
@@ -8,7 +8,7 @@
 
 <g class="t" text-anchor="middle">
   <circle cx="66" cy="206" r="10" fill="{call}"/>
-  <text x="66" y="246" font-size="19" class="b" fill="{ink}">A call</text>
+  <text x="66" y="246" font-size="19" class="b" fill="{ink}">A decision</text>
   <text x="66" y="270" font-size="16" fill="{soft}">Guess it, or</text>
   <text x="66" y="291" font-size="16" fill="{soft}">leave it blank?</text>
 </g>
@@ -37,17 +37,17 @@
   <text x="660" y="80" font-size="20" class="b" fill="{ink}">It needs a person</text>
   <text x="660" y="105">The agent stops and asks.</text>
   <circle cx="636" cy="206" r="9" fill="{call}"/>
-  <text x="660" y="212" font-size="20" class="b" fill="{ink}">A line settles it</text>
-  <text x="660" y="237">The agent makes the call</text>
-  <text x="660" y="259">and names the line.</text>
+  <text x="660" y="212" font-size="20" class="b" fill="{ink}">A rule settles it</text>
+  <text x="660" y="237">The agent decides</text>
+  <text x="660" y="259">and names the rule.</text>
   <circle cx="636" cy="338" r="9" fill="none" stroke="{ink}" stroke-width="2.5" stroke-dasharray="4 4"/>
-  <text x="660" y="344" font-size="20" class="b" fill="{ink}">No line covers it</text>
+  <text x="660" y="344" font-size="20" class="b" fill="{ink}">No rule covers it</text>
   <text x="660" y="369">Easy to undo: decide, and</text>
   <text x="660" y="391">leave a note. If not, ask.</text>
 </g>
 
 <path d="M636 360V430Q636 446 620 446H484M224 446Q208 446 208 430V390" fill="none" stroke="{soft}" stroke-width="1.5" stroke-dasharray="5 5" marker-end="url(#a)"/>
 <text x="354" y="452" text-anchor="middle" font-size="20" class="t b" fill="{ink}">You review the notes</text>
-<text x="354" y="480" text-anchor="middle" font-size="17" class="t" fill="{soft}">A call that keeps coming back becomes one new line,</text>
+<text x="354" y="480" text-anchor="middle" font-size="17" class="t" fill="{soft}">A question that keeps coming back becomes one new rule,</text>
 <text x="354" y="502" text-anchor="middle" font-size="17" class="t" fill="{soft}">so nobody argues it again.</text>
 </svg>

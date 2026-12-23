@@ -7,13 +7,16 @@ default, and edited a live page the founder wanted to be asked about.
 
 This puts your team's [Decision Stack](https://www.thedecisionstack.com) where
 the work happens: a card of under 200 words that every agent session starts
-with, written from decisions you have already made. When a line settles a call,
-the agent makes it and names the line. When no line does, it leaves you a note,
-and the calls that keep coming back become your next line.
+with, written from decisions you have already made. When a rule on the card settles a
+decision, the agent makes it and names the rule. When none does, it leaves you a
+note, and the questions that keep coming back become your next rule.
+
+**[Try three decisions yourself](https://zentrik-ai.github.io/decision-stack-harness/)**.
+It takes three minutes and there is nothing to install.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/how-it-works-dark.svg">
-  <img src="docs/images/how-it-works-light.svg" alt="A call meets the card. If a line settles it, the agent makes the call and names the line. If it needs a person, the agent asks. If no line covers it and the call is easy to undo, the agent decides and leaves a note, and you review the notes." width="920">
+  <img src="docs/images/how-it-works-light.svg" alt="A decision meets the card. If a rule settles it, the agent decides and names the rule. If it needs a person, the agent asks. If no rule covers it and the decision is easy to undo, the agent decides and leaves a note, and you review the notes." width="920">
 </picture>
 
 ## Start
@@ -53,7 +56,7 @@ assistant read its repository, and opened with this:
 > Mina's count), and refunds before the promoter agrees. Nobody has written that
 > down as a rule.
 
-The founder answered three messages. This is the whole card:
+The founder sent four short replies. This is the whole card:
 
 > **Where we're going.** The 1,400 independent rooms in the UK and Ireland sell
 > out, and we only win when they do.
@@ -82,21 +85,22 @@ The founder answered three messages. This is the whole card:
 
 ## Does it work?
 
-We gave agents 20 product calls at four made-up companies, with agents playing
-the leaders. Five fresh agents answered each call, with and without the card.
+We gave agents 20 product decisions at four made-up companies, with agents
+playing the leaders. Five fresh agents answered each one, with and without the
+card.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/results-dark.svg">
-  <img src="docs/images/results-light.svg" alt="Dot chart. Without the card, 45 of 100 answers match the leader. With the card, 79 of 100 do. Each column of five dots is one call, and the five agents almost always agree with each other." width="920">
+  <img src="docs/images/results-light.svg" alt="Dot chart. Without the card, 45 of 100 answers match the leader. With the card, 79 of 100 do. Each column of five dots is one decision, and the five agents almost always agree with each other." width="920">
 </picture>
 
-Five agents nearly always answered alike, so it is fairer to count calls: the
-majority matched the leader on 9 of 20 without the card and on 16 with it. On
-the calls the leader wanted a person to make, 4 of 20 answers chose to ask. With
-the card, all 20 did.
+Five agents nearly always answered alike, so it is fairer to count decisions:
+the majority matched the leader on 9 of 20 without the card and on 16 with it.
+On the decisions the leader wanted a person to make, 4 of 20 answers chose to
+ask. With the card, all 20 did.
 
-The card also lost four calls, mostly because the leader had never mentioned the
-subject, and a vaguely worded line failed even when agents had read it.
+The card also lost four decisions, mostly because the leader had never mentioned
+the subject, and a vaguely worded rule failed even when agents had read it.
 [What we tried, what went wrong and what this does not prove](sim/README.md).
 
 ## A month later
@@ -104,7 +108,7 @@ subject, and a vaguely worded line failed even when agents had read it.
 The card gets better by being used. In our longest run, agents met the same
 open question in a receipt email, an audience list and a weekly report, and
 gathered all three in one note. The person running the review read it and wrote
-a new line:
+a new rule:
 
 > What a venue knows about its fans belongs to that venue. We never use it to
 > sell another venue's show, even when it would sell tickets.
@@ -117,8 +121,8 @@ a new line:
 | Say | You get |
 | --- | --- |
 | *set up our decision stack* | A draft from what you have already decided, then the card, installed |
-| *take this to the stack* | The line that settles a request, what it costs, and what would change the answer |
-| *review our decision stack* | The calls that kept coming back, and one proposed line for each |
+| *take this to the stack* | The rule that settles a request, what it costs, and what would change the answer |
+| *review our decision stack* | The questions that kept coming back, and one proposed rule for each |
 
 Setup leaves one block in your instructions file and one folder:
 
@@ -130,7 +134,7 @@ decision-stack/
   objectives.md            What is important right now?
   opportunities.md         What actions are we taking?
   principles.md            How do we choose between actions?
-  ledger/                  the calls the stack did not settle
+  ledger/                  the decisions the stack did not settle
 ```
 
 A layer that already lives somewhere good stays there. The file just says where.
@@ -159,7 +163,7 @@ setup can start from a stack you made anywhere else.
 
 ## Contributing
 
-Tell us about a call your card got wrong; that is the most useful thing you can
+Tell us about a decision your card got wrong; that is the most useful thing you can
 send. [CONTRIBUTING.md](CONTRIBUTING.md) has the rest.
 
 Apache 2.0. The Decision Stack, its name and its book belong to Martin Eriksson.

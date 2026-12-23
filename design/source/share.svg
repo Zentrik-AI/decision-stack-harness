@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="t">
+<title id="t">Your agents agree with each other. Do they agree with you?</title>
+<!-- fonts -->
+<rect width="1200" height="630" fill="{ground}"/>
+<text class="h" font-size="70" fill="{ink}"><tspan x="70" y="124">Your agents agree with each other.</tspan><tspan x="70" y="206">Do they agree with you?</tspan></text>
+<g class="t b" font-size="34" fill="{ink}">
+  <rect x="70" y="278" width="1060" height="112" rx="14" fill="{ground}" stroke="{rule}" stroke-width="2.5"/>
+  <text x="104" y="346">Fix the bug</text>
+  <circle cx="1076" cy="334" r="16" fill="none" stroke="{ink}" stroke-width="5"/>
+  <text x="1040" y="345" text-anchor="end" font-size="27" style="font-weight:400" fill="{soft}">the person in charge</text>
+  <rect x="70" y="414" width="1060" height="112" rx="14" fill="{tint}"/>
+  <text x="104" y="482">Ship the feature</text>
+  <text x="852" y="481" text-anchor="end" font-size="27" style="font-weight:400" fill="{soft}">five AI agents</text>
+  <g fill="{call}"><circle cx="888" cy="470" r="17"/><circle cx="935" cy="470" r="17"/><circle cx="982" cy="470" r="17"/><circle cx="1029" cy="470" r="17"/><circle cx="1076" cy="470" r="17"/></g>
+</g>
+<text x="70" y="586" class="t" font-size="27" fill="{soft}">Make three product decisions and see. Decision Stack Harness</text>
+</svg>
