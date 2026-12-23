@@ -20,6 +20,7 @@ const fill = (drawing, value) => drawing.replace(/\{(\w+)\}/g, (whole, name) => 
 
 for (const file of readdirSync(join(here, 'source')).filter((name) => name.endsWith('.svg'))) {
   for (const [theme, colours] of Object.entries(themes)) {
+    if (file === 'share.svg' && theme === 'dark') continue; // sites show one picture to everyone
     const drawing = fill(read(`source/${file}`).replace('<!-- fonts -->', `<style>${fonts}${type}</style>`), (name) => colours[name]);
     writeFileSync(join(here, '../docs/images', file.replace('.svg', `-${theme}.svg`)), drawing);
   }

@@ -7,9 +7,9 @@ more repositories and teams.
 ## What happens on its own
 
 Every agent session starts with the card, because it sits in the instructions
-file your agents already read. When a line settles a call, the agent makes it
-and names the line, so you can see the reasoning in its report. When no line
-covers a call and it is easy to undo, the agent decides, keeps going and leaves
+file your agents already read. When a rule settles a decision, the agent makes
+it and names the rule, so you can see the reasoning in its report. When no rule
+covers a decision and it is easy to undo, the agent decides, keeps going and leaves
 a note in `decision-stack/ledger/`. When it is not, the agent asks.
 
 Nothing else runs in the background. There are no hooks and no service: the card
@@ -23,11 +23,11 @@ offers to add a `CLAUDE.md` with one line: `@AGENTS.md`.
 ## What needs you
 
 **A review every few weeks.** Put the date in your calendar, then say *review our
-decision stack*. You get a short list: the calls that kept coming back, and a
-proposed line for each. Bring whoever would argue the other side.
+decision stack*. You get a short list: the questions that kept coming back, and
+a proposed rule for each. Bring whoever would argue the other side.
 
 **A real question, any time.** Say *take this to the stack* and paste the
-request, spec or plan. You get the line that settles it, what it costs, and
+request, spec or plan. You get the rule that settles it, what it costs, and
 what would change the answer. Useful when you have to say no to someone and
 want the reason in one sentence.
 
@@ -90,7 +90,7 @@ where two teams would answer "how?" differently. Martin Eriksson explains
 
 When a team does need its own card, run setup in its repository and give it the
 company's. The team adds what is specific to its work. Where they disagree, the
-company's line wins.
+company's rule wins.
 
 ## Which file the card goes in
 
@@ -103,7 +103,7 @@ company's line wins.
 
 The check warns you when Claude Code would miss the card.
 
-## When to throw a line away
+## When to throw a rule away
 
 A principle that nobody has used in two reviews is taking up room in every
 session. Move it to `decision-stack/principles.md` and keep the card short.

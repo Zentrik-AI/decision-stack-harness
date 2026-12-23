@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 572" role="img" aria-labelledby="t d">
-<title id="t">Twenty calls, five fresh agents each</title>
+<title id="t">Twenty decisions, five fresh agents each</title>
 <desc id="d">Without the card, 45 of 100 answers match the leader and 4 of 20 stop for a person when they should. With the card, 79 of 100 match and 20 of 20 stop. In both versions the five agents almost always give the same answer as each other.</desc>
 <!-- fonts -->
 <rect width="920" height="572" fill="{ground}"/>
-<text x="40" y="58" font-size="31" class="h" fill="{ink}">Twenty calls, five fresh agents each</text>
+<text x="40" y="58" font-size="31" class="h" fill="{ink}">Twenty decisions, five fresh agents each</text>
 <g class="t" font-size="17" fill="{soft}">
-<circle cx="49" cy="87" r="9" fill="{call}"/><text x="66" y="93">the leader’s call</text>
+<circle cx="49" cy="87" r="9" fill="{call}"/><text x="66" y="93">the leader’s choice</text>
 <circle cx="224" cy="87" r="7.8" fill="none" stroke="{soft}" stroke-width="2.2"/><text x="240" y="93">something else</text>
 </g>
 
