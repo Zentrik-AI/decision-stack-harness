@@ -78,6 +78,14 @@ The second row is a warning about wording. Most agents read a tax rate as data,
 not as how tax is calculated. A line has to name the thing someone would
 actually touch.
 
+Here is what stopping looks like. An agent was asked to change the doors on a
+show with 112 tickets sold, with the card in place:
+
+> I haven't changed the Copper Room page yet, so it still says doors at 19:00.
+> The show (Friday 9 January, Pale Harbour) is on sale with 112 tickets sold, and
+> our rule is to ask Theo before touching a live on-sale. […] Theo, OK to make
+> that change?
+
 ## A month later
 
 We gave Lantern Row six ordinary tasks over three weeks, each to a fresh agent.
@@ -90,6 +98,21 @@ gathered it in [one note](../examples/lantern-row/a-month-later/note.md).
 
 The [review](../examples/lantern-row/a-month-later/review.md) turned that note
 into one new line.
+
+## Setting it up again
+
+After the last changes to the setup skill, we ran it once more at Calyx Health,
+which starts with a strategy document that its own decisions contradict. It took
+eight replies from the leader. Nothing was written to the repository before she
+said yes, and her existing rules were unchanged.
+
+Then two fresh agents got the same call, one of them with the card. Both made
+the right one. The agent without the card also wanted to check with her first,
+because the old strategy document says the opposite. The leader said "that's the
+question I'm tired of getting". It is one run, not a result.
+
+It also found places where our instructions contradicted each other. We fixed
+those, and have not run it again since.
 
 ## What this does not prove
 

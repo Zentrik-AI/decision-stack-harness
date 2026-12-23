@@ -19,7 +19,7 @@ First look for a note about the same call. If there is one, add a line to it:
 `<date>-<three-or-four-words>.md`:
 
     Call: <the decision, in one line>
-    Chose: <what you did, and why>
+    Chose: <what, whether an agent or a person chose it, and why>
     Stack: <the line that failed, or "no line covers this">
     Suggest: <"X, even over Y", if one is obvious>
 

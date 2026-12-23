@@ -44,7 +44,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: Zentrik-AI/decision-stack-harness@v0.2.0
+      - uses: Zentrik-AI/decision-stack-harness@v0.2.1
 ```
 
 ## Decide who can change it

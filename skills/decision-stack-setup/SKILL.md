@@ -31,8 +31,8 @@ one line what is confirmed and what is still open, and go on from there.
 Otherwise gather what they have already decided, and never ask for something
 they have written down:
 
-- The agent instructions files. Find the main one and read it closely. You
-  will not repeat or soften anything it says.
+- The agent instructions files. Find the main one and read it closely. The
+  card never softens a rule that is already there.
 - Vision, strategy, objectives, roadmap, values. Then the places where people
   really decide: decision logs, pull request templates, review checklists,
   meeting notes, corrections given to agents. Principles hide in "always",
@@ -82,8 +82,9 @@ Hold the bar on four points. Push back once, plainly, with a sharper version.
 If they keep theirs, it stays.
 
 - **A strategy choice names what it gives up** and why that is right today.
-  Ask who in the company would argue the other side, and record whether they
-  have.
+  Ask once, for the choice most likely to be argued with, who in the company
+  would argue the other side and whether they have. Record the others as not
+  asked.
 - **A principle costs something.** If nobody sensible would choose the
   opposite, it settles nothing. Principles are the trade-offs in the strategy,
   written so they settle a call, so when a principle and a choice say the same
@@ -105,8 +106,13 @@ start: the ledger will show which lines are missing.
 
 ## 4. Agree it, then write it
 
-Show the block first, exactly as it will be written, with how many words every
-agent session will carry. Ask to install it. Nothing goes into their repository
+If the stack now disagrees with an older document, settle that first: ask
+whether the card should say which one wins. Leave the document itself alone and
+log it in the ledger.
+
+Show the block exactly as it will be written, with how many words every agent
+session will carry. Ask to install it, and ask nothing else in that message.
+Say which words in the folder are yours. Nothing goes into their repository
 before a yes, and what goes in is what they approved, character for character.
 If something changes afterwards, show the changed line and ask again. If they
 have already said "put in what we have", take that as the yes and show them
@@ -138,13 +144,14 @@ the call is easy to undo, make it, keep going, and leave a note as
 <!-- decision-stack:end -->
 ```
 
-- At most 200 words, three choices and five principles. If it runs over, they
-  decide what goes.
+- At most 200 words, three choices and five principles. If it runs over, take
+  out the line with the least behind it, say which one, and let them swap it.
 - Write real dates. "This year" means something else on 1 January. If a line
   runs out within a month, say so and put the review before it does.
 - Leave out any section with nothing confirmed in it, and working rules the
-  instructions file already has. A correction recorded there that is really a
-  trade-off does belong on the card.
+  instructions file already has. The exception is a rule there that is really a
+  trade-off. It belongs on the card, so tell them it is now in both places and
+  let them decide whether the old one goes.
 - The last two lines are about the agent, not the product. "Agents never send a
   refund themselves" still lets an agent build a refund feature. Name the thing
   an agent would actually touch: "change a tax rate" holds where "change how tax
@@ -160,8 +167,8 @@ Then write the layer files:
   date you read it.
 - A layer that was scattered, weak or missing is written here, in their words,
   with who said it and when.
-- If the stack now disagrees with an older document, leave that document alone,
-  add a note to the ledger, and ask whether the card should say which one wins.
+- "What it costs us" is what they gave up in the decision the principle came
+  from. If nobody said, write "Not said yet".
 - Remove every placeholder and instruction from the template.
 
 Check the result with `node scripts/decision-stack.mjs check <repository>`
@@ -175,7 +182,8 @@ card without the folder behind it, the other gets neither. Show both answers
 side by side.
 
 - If the card changed the call the right way, say which line did it.
-- If both made the same call, say so. Do not claim a difference.
+- If both made the same call, say so. Do not claim a difference. If only one of
+  them wanted to check with somebody first, say that too.
 - If the agent with the card got it wrong, a line is missing or unclear. Offer
   one, in their words, and go back to step 4 if they want it.
 
@@ -184,10 +192,14 @@ you have not tested it.
 
 ## 6. Close
 
-In four lines or fewer: what you created and the one file you changed, what is
-still open, who runs the review and on what date, and who has to see the card
-before the team relies on it: anyone who would argue the other side. A choice
-they have not seen has not been argued yet, and `strategy.md` says so.
+Four short points:
+
+- what you created, and the one file you changed
+- what is still open
+- who runs the review, and on what date
+- who has to see the card before the team relies on it: anyone who would argue
+  the other side. A choice they have not seen has not been argued yet, and
+  `strategy.md` says so.
 
 ## Manner
 

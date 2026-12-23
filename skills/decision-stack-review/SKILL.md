@@ -32,7 +32,8 @@ Your first message says what the stack settled since last time, lists what needs
 them in a line each, and starts on the first. The most repeated call goes
 first.
 
-Say who made each call. Agents tend to agree with each other whether or not they
+Say whether an agent or a person made each call, or that the note does not say.
+Agents tend to agree with each other whether or not they
 agree with the team, so three matching notes from agents are one question, not
 three votes. Ask what the person would have done before you show the line an
 agent suggested. Then propose the change:
