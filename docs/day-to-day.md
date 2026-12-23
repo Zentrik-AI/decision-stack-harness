@@ -9,11 +9,16 @@ more repositories and teams.
 Every agent session starts with the card, because it sits in the instructions
 file your agents already read. When a line settles a call, the agent makes it
 and names the line, so you can see the reasoning in its report. When no line
-covers a call, it decides, keeps going and leaves a note in
-`decision-stack/ledger/`.
+covers a call and it is easy to undo, the agent decides, keeps going and leaves
+a note in `decision-stack/ledger/`. When it is not, the agent asks.
 
 Nothing else runs in the background. There are no hooks and no service: the card
 is text your agents already load.
+
+To check that a tool loads it, open a new session and ask what your decision
+stack says, without letting it open a file. Claude Code skips `AGENTS.md` when
+there is a `CLAUDE.md` in the same folder or any folder above it, so setup
+offers to add a `CLAUDE.md` with one line: `@AGENTS.md`.
 
 ## What needs you
 
@@ -44,7 +49,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: Zentrik-AI/decision-stack-harness@v0.2.1
+      - uses: Zentrik-AI/decision-stack-harness@v0.2.2
 ```
 
 ## Decide who can change it

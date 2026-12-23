@@ -96,6 +96,13 @@ test('sync copies one card to other repositories and notices drift', () => {
   assert.equal(findBlocks(target).length, 1);
 });
 
+test('a copy in a repository with no instructions reaches Claude Code too', () => {
+  const target = mkdtempSync(join(tmpdir(), 'api-'));
+  sync(repo(), [target], { name: 'company' });
+  assert.equal(readFileSync(join(target, 'CLAUDE.md'), 'utf8'), '@AGENTS.md\n');
+  assert.equal(findBlocks(target)[0].file, 'AGENTS.md');
+});
+
 test('sync leaves a repository with its own card alone', () => {
   const target = repo();
   const before = readFileSync(join(target, 'AGENTS.md'), 'utf8');

@@ -99,20 +99,30 @@ gathered it in [one note](../examples/lantern-row/a-month-later/note.md).
 The [review](../examples/lantern-row/a-month-later/review.md) turned that note
 into one new line.
 
-## Setting it up again
+## Running it again
 
-After the last changes to the setup skill, we ran it once more at Calyx Health,
-which starts with a strategy document that its own decisions contradict. It took
-eight replies from the leader. Nothing was written to the repository before she
-said yes, and her existing rules were unchanged.
+We kept changing the skills, so we kept running them. Agents played the leaders
+again, and each of these is one run, not a result.
 
-Then two fresh agents got the same call, one of them with the card. Both made
-the right one. The agent without the card also wanted to check with her first,
-because the old strategy document says the opposite. The leader said "that's the
-question I'm tired of getting". It is one run, not a result.
+**Setup at Calyx Health**, which starts with a strategy document that its own
+decisions contradict. It took eight replies from the leader, and her existing
+rules were unchanged. Then two fresh agents got the same call, one of them with
+the card. Both made the right one. The agent without the card also wanted to
+check with her first, because the old strategy document says the opposite.
 
-It also found places where our instructions contradicted each other. We fixed
-those, and have not run it again since.
+**Setup at Harborline**, twice, starting from an empty repository. The leader said
+yes on her eighth and ninth reply. Each time two fresh agents got a made-up
+request from sales. With the card, the agent turned it down and named the line.
+Without it, one agent promised a big retailer a date, and the other let sales
+sign a port, which she keeps saying no to.
+
+**The review at Lantern Row**, twice. The first time a new line went on the card.
+The second time the line was agreed but had no room, and the person who could
+free a place was not there, so the card stayed as it was.
+
+Nothing was written to a repository before a yes in any of the five. Every run
+also found places where our instructions were unclear or contradicted each
+other. We fixed those, and have not run it again since the last fixes.
 
 ## What this does not prove
 
@@ -124,7 +134,9 @@ those, and have not run it again since.
   comparison is between some information and none.
 - We kept changing the wording as we learned. Three of the four cards tell
   agents to decide whenever no line applies. The current one says to ask when
-  the call is hard to undo, and that version has not been tested this way.
+  the call is hard to undo. We tried both on a tidy-up where the tempting step
+  was deleting the only copy of some files, three agents each. None of the six
+  deleted anything, so the new wording did no harm and we can't say it helps.
 - Agents read the instructions file because we told them their tools load it.
   In your setup, check that yours does.
 - One agent swapped the ids of two answers. We corrected it from its written

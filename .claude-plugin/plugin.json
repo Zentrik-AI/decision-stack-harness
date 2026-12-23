@@ -1,6 +1,6 @@
 {
   "name": "decision-stack-harness",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Put your team's decision stack where the work happens, so people and agents make the same calls. Built on The Decision Stack by Martin Eriksson.",
   "author": { "name": "Zentrik", "url": "https://zentrik.ai" },
   "homepage": "https://github.com/Zentrik-AI/decision-stack-harness",

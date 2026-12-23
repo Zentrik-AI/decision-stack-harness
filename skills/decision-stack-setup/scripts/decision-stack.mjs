@@ -159,6 +159,7 @@ export function sync(source, targets, { write = true, name = basename(resolve(so
     const ledger = join(target, 'decision-stack/ledger/README.md');
     if (next === text && existsSync(ledger)) return { target, file, state: 'current', note };
     if (!write) return { target, file, state: blocks.length ? 'out of date' : 'missing', note };
+    if (!INSTRUCTION_FILES.some((candidate) => existsSync(join(target, candidate)))) writeFileSync(join(target, 'CLAUDE.md'), '@AGENTS.md\n');
     writeFileSync(path, next);
     if (!existsSync(ledger)) {
       mkdirSync(dirname(ledger), { recursive: true });

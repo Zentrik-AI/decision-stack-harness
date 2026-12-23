@@ -21,7 +21,8 @@ and how to tell a weak one.
 - **The folder.** `decision-stack/` at the root of the repository, from
   `assets/decision-stack/`: one file per layer and a `ledger/`.
 
-No other file changes. Paths in the card start at the repository root.
+Nothing else changes, apart from a one-line `CLAUDE.md` when Claude Code needs it
+to see the card (step 4). Paths in the card start at the repository root.
 
 ## 1. Look
 
@@ -66,9 +67,13 @@ full one.
 
 ## 3. Fill the gaps that matter
 
-Ask only what would change a call someone makes this month. Five questions is
-a lot; three is normal. If they stop answering, go to step 4 with what is
-confirmed.
+Ask only what would change a call someone makes this month. Three questions is
+normal, and a few more when nothing was written down. If they stop answering, go
+to step 4 with what is confirmed.
+
+Start by checking that the draft connects. Take one thing they are building now
+and ask why until you reach the first line. If a rung is missing, or two rungs
+measure different things, ask about that first.
 
 - One question per message, and only one thing asked in it.
 - Ask about something that happened. "Two teams wanted the same engineers last
@@ -76,15 +81,16 @@ confirmed.
   finds a slogan.
 - Always cover two things: what an agent must never do alone, and the name of
   the person who will run the review. For the first, ask what has gone wrong or
-  would be costly.
+  would be costly. For the second, say what the review is and ask for a name:
+  about once a month that person reads the short notes agents left when the card
+  did not settle a call.
 
 Hold the bar on four points. Push back once, plainly, with a sharper version.
 If they keep theirs, it stays.
 
 - **A strategy choice names what it gives up** and why that is right today.
   Ask once, for the choice most likely to be argued with, who in the company
-  would argue the other side and whether they have. Record the others as not
-  asked.
+  would argue the other side. Record the others as not asked.
 - **A principle costs something.** If nobody sensible would choose the
   opposite, it settles nothing. Principles are the trade-offs in the strategy,
   written so they settle a call, so when a principle and a choice say the same
@@ -95,10 +101,6 @@ If they keep theirs, it stays.
   never do against the principles too: "fix scheduling bugs first" and "never
   touch a live schedule" need a line between them.
 
-Before you show the card, check that it connects. Take one thing they are
-building now and ask why until you reach the first line. If a rung is missing,
-that is the most useful question you can ask next.
-
 What they have not decided stays undecided. Write "Not decided yet" in the
 layer file, and list everything still open in one ledger note called
 `<date>-open-after-setup.md`. Never fill it in for them. A short card is a good
@@ -106,14 +108,15 @@ start: the ledger will show which lines are missing.
 
 ## 4. Agree it, then write it
 
-If the stack now disagrees with an older document, settle that first: ask
-whether the card should say which one wins. Leave the document itself alone and
-log it in the ledger.
+If the stack now disagrees with an older document, or with something the company
+says out loud, settle that first: ask whether the card should say which one wins.
+Leave the document itself alone and log it in the ledger.
 
 Show the block exactly as it will be written, with how many words every agent
-session will carry. Ask to install it, and ask nothing else in that message.
-Say which words in the folder are yours. Nothing goes into their repository
-before a yes, and what goes in is what they approved, character for character.
+session will carry. In the same message, name every file you will create or add
+to, and say which words in the folder are yours. Ask for one yes that covers all
+of it, and ask nothing else. Nothing goes into their repository before that yes,
+and the card that goes in is the one they approved, character for character.
 If something changes afterwards, show the changed line and ask again. If they
 have already said "put in what we have", take that as the yes and show them
 what went in.
@@ -148,7 +151,8 @@ the call is easy to undo, make it, keep going, and leave a note as
   out the line with the least behind it, say which one, and let them swap it.
 - Write real dates. "This year" means something else on 1 January. If a line
   runs out within a month, say so and put the review before it does.
-- Leave out any section with nothing confirmed in it, and working rules the
+- Leave out any section with nothing confirmed in it, the detail or customer
+  needs part when nobody knows where those live, and working rules the
   instructions file already has. The exception is a rule there that is really a
   trade-off. It belongs on the card, so tell them it is now in both places and
   let them decide whether the old one goes.
@@ -156,10 +160,12 @@ the call is easy to undo, make it, keep going, and leave a note as
   refund themselves" still lets an agent build a refund feature. Name the thing
   an agent would actually touch: "change a tax rate" holds where "change how tax
   is calculated" does not.
-- If there is no instructions file, say you will create `AGENTS.md`, which
-  coding agents read at the start of every session, and ask first. If there is
-  a `CLAUDE.md` that does not import `AGENTS.md`, put the card in `CLAUDE.md`,
-  or Claude Code will not see it.
+- If there is no instructions file, create `AGENTS.md`, which coding agents read
+  at the start of every session. If there is a `CLAUDE.md` that does not import
+  `AGENTS.md`, put the card in `CLAUDE.md`, or Claude Code will not see it.
+- If the card goes in `AGENTS.md` and there is no `CLAUDE.md` beside it, add one
+  with the single line `@AGENTS.md`. Claude Code skips `AGENTS.md` when any folder
+  above it has a `CLAUDE.md`, and you cannot see how everyone's folders are set up.
 
 Then write the layer files:
 
@@ -194,7 +200,7 @@ you have not tested it.
 
 Four short points:
 
-- what you created, and the one file you changed
+- what you created and what you changed
 - what is still open
 - who runs the review, and on what date
 - who has to see the card before the team relies on it: anyone who would argue
